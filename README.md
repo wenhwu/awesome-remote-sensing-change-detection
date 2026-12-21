@@ -3,8 +3,13 @@
 
 A comprehensive and up-to-date compilation of datasets, tools, methods (including foundation models, diffusion models, transformers, and CNNs), review papers, and competitions for remote sensing change detection.
 
+> [!NOTE]
+> Reasonable use of AI assistance is permitted. However, pull requests with obvious signs of AI-generated content or insufficient human refinement will be rejected outright without explanation.
+
 # Contents
 
+- [`Awesome Remote Sensing Change Detection`](#awesome-remote-sensing-change-detection)
+- [Contents](#contents)
 - [Datasets](#datasets)
   - [Optical Datasets](#optical-datasets)
   - [Multi-Modal and SAR Datasets](#multi-modal-and-sar-datasets)
@@ -16,8 +21,6 @@ A comprehensive and up-to-date compilation of datasets, tools, methods (includin
     - [Transformers](#transformers)
     - [CNNs](#cnns)
   - [Traditional Methods](#traditional-methods)
-    - [Common Methods](#common-methods)
-    - [New Methods](#new-methods)
 - [Review Papers](#review-papers)
 - [Competitions](#competitions)
 - [Satellite Data Resources for Disaster Response](#satellite-data-resources-for-disaster-response)
