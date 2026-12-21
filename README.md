@@ -23,6 +23,7 @@ A comprehensive and up-to-date compilation of datasets, tools, methods (includin
 - [Satellite Data Resources for Disaster Response](#satellite-data-resources-for-disaster-response)
 - [More Resources](#more-resources)
 - [Citation](#citation)
+- [License](#license)
 
 
 # Datasets
