@@ -364,3 +364,11 @@ If you find our project useful in your research, please consider citing:
     year={2019}
 }
 ```
+
+# License
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
+
+This repository is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE).
+
+Third-party resources listed in this repository remain subject to their respective licenses.
