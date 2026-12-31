@@ -1,5 +1,5 @@
 # <p align=center>`Awesome Remote Sensing Change Detection`</p>
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) [![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://GitHub.com/Naereen/StrapDown.js/graphs/commit-activity) [![PR's Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat)](http://makeapullrequest.com) [![made-with-Markdown](https://img.shields.io/badge/Made%20with-Markdown-1f425f.svg)](http://commonmark.org)![Forks](https://img.shields.io/github/forks/wenhwu/awesome-remote-sensing-change-detection?style=social)![GitHub stars](https://img.shields.io/github/stars/wenhwu/awesome-remote-sensing-change-detection?style=social)![Last Commit](https://img.shields.io/github/last-commit/wenhwu/awesome-remote-sensing-change-detection.svg?style=flat&logo=github&label=Last%20Commit)[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE) [![MITNC Pulse](https://mitncpulse.dev/badges/155948788.svg)](https://mitncpulse.dev/#repo/wenhwu/awesome-remote-sensing-change-detection)
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) [![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://GitHub.com/Naereen/StrapDown.js/graphs/commit-activity) [![PR's Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat)](http://makeapullrequest.com) [![made-with-Markdown](https://img.shields.io/badge/Made%20with-Markdown-1f425f.svg)](http://commonmark.org)![Forks](https://img.shields.io/github/forks/wenhwu/awesome-remote-sensing-change-detection?style=social)![GitHub stars](https://img.shields.io/github/stars/wenhwu/awesome-remote-sensing-change-detection?style=social)![Last Commit](https://img.shields.io/github/last-commit/wenhwu/awesome-remote-sensing-change-detection.svg?style=flat&logo=github&label=Last%20Commit)[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
 
 A comprehensive and up-to-date compilation of datasets, tools, methods (including foundation models, diffusion models, transformers, and CNNs), review papers, and competitions for remote sensing change detection.
 
@@ -373,8 +373,8 @@ If you find our project useful in your research, please consider citing:
 
 # License
 
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
 
-This repository is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE).
+This repository is licensed under the [MIT + No Capture License (MITNC-1.1)](./LICENSE).
 
 Third-party resources listed in this repository remain subject to their respective licenses.

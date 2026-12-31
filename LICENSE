@@ -1,88 +1,119 @@
-MIT + NO CLAUDE License (MITNC-1.0)
-SPDX-License-Identifier: LicenseRef-MITNC-1.0
+MIT + No Capture License (MITNC-1.1)
+SPDX-License-Identifier: LicenseRef-MITNC-1.1
+Source-Available License (Not OSI Open Source)
 
 Copyright (c) 2019-2026 Awesome RSCD Contributors
 
-Permission is hereby granted, free of charge, to any person or entity —
-EXCEPT any Excluded Party defined below — obtaining a copy of this
-software, source code, research, prose, documentation, benchmarks,
-datasets, weights, configurations, and associated files (the "Work"),
-to deal in the Work without restriction, including without limitation
-the rights to use, copy, modify, merge, publish, distribute, sublicense,
-and/or sell copies of the Work, and to permit persons to whom the Work
-is furnished to do so, subject to the following conditions:
+Subject to the exclusions and conditions below (including Section 2(e)),
+permission is hereby granted, free of charge, to any person or entity
+other than an Excluded Party obtaining a copy of this software, source
+code, research, prose, documentation, benchmarks, datasets, weights,
+configurations, and associated files (the "Work"), to use, copy, modify,
+merge, publish, distribute, sublicense, and/or sell the Work.
 
-1. NOTICE AND FLOW-DOWN.
-   The above copyright notice, this permission notice, and Section 2
-   (NO CLAUDE EXCLUSION) shall be included in all copies or substantial
-   portions of the Work. Any redistribution, sublicense, or derivative
-   work (including trained weights, datasets, or benchmarks derived from
-   the Work) must remain subject to Section 2. Any purported license or
-   sublicense to an Excluded Party is void.
+1. NOTICE, CMI, AND FLOW-DOWN. Every copy or substantial portion of the
+Work must keep the above copyright notice, this entire license (including
+Sections 1 and 2), the SPDX identifier, and any attribution or
+rights-management identifier the author links to this license. Where
+protected as copyright management information (17 U.S.C. § 1202(c)) or
+electronic rights-management information, none of it may be removed or
+altered in copying, scraping, ingestion, or distribution. "Covered
+Artifact" means the Work, any substantial portion or direct modification
+of it, and any dataset, synthetic training corpus, benchmark, or
+fine-tuned weights incorporating or derived from it (not independent
+third-party material or unrelated end-user apps in ordinary commerce).
+Redistributed or sublicensed Covered Artifacts remain subject to this
+license. Grants under this license to Excluded Parties are void.
 
-2. NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS.
-   This Section 2 is a limitation on the scope of the license grant and
-   an express reservation of all rights against Excluded Parties,
-   including an express machine-readable and contractual opt-out from
-   text and data mining (including under Article 4(3) of EU Directive
-   2019/790 and equivalent laws worldwide). No license, permission, or
-   right of any kind under copyright, patent, or otherwise is granted
-   to any Excluded Party.
+2. NO CAPTURE EXCLUSION AND RESERVATION OF RIGHTS. This Section limits the
+grant. All text and data mining rights are expressly reserved (including
+EU Directive 2019/790 Art. 4(3) and equivalent laws worldwide) and
+licensed only to non-Excluded parties, except as non-waivable law
+requires. No copyright, patent, database, or other right is granted to an
+Excluded Party, absent written terms with the copyright holder.
+(a) Excluded Party. Any public or private entity whose Controlled Group
+trains, post-trains, or commissions a general-purpose or foundation AI
+model on publicly available third-party works (directly or via base models
+or synthetic data) and, for that model, its family, or successors:
+(i) Asymmetric Research Restriction: offers a public model that blocks or
+materially degrades lawful scientific, software, defensive security, or
+AI/ML research (including pretraining, architecture, tokenizer, optimizer,
+or scaling) by policy, classifier, or capability cap, while keeping an
+internal or privileged model free of that restriction or cap; or
+(ii) Asymmetric VIP Gating: externally offers or deploys a general-purpose
+frontier model or capability tier to an invitation-only, discretionarily
+vetted, government-selected, or exclusive partner group, but withholds
+substantially equivalent capabilities from the public on practically
+obtainable, non-discriminatory published terms ("Public Terms").
+"Controlled Group" means the entity, its predecessors, assignors,
+successors and assigns, any entity controlling, controlled by, or under
+common control with it (by majority voting ownership or power to direct
+management or policies), and any coordinating joint venture or funded
+proxy. Excluded Parties also include (A) officers, directors, employees,
+contractors, and agents, solely while acting for such a Controlled Group;
+and (B) any third-party cloud distributor, marketplace, or hosting
+intermediary, solely while and to the extent it hosts, fine-tunes,
+evaluates, operates, or commercially distributes a model or service whose
+restriction or gating triggers Section 2(a)(i) or 2(a)(ii) for an Excluded
+Party, or supplies it training or evaluation data (never its unrelated
+products, open-source teams, or non-Excluded customer workloads).
+(b) Safe Harbors. Conduct as to a model does not trigger Section 2(a) if
+the Controlled Group (i) publicly releases unrestricted weights of the
+uncapped or gated model (or a substantially equivalent one) for public use
+and research. Nor is an entity excluded solely for: (ii) narrow safeguards
+strictly against unlawful acts, CSAM, non-consensual intimate imagery,
+CBRN weapons, or unauthorized active cyberattacks or malware, never as a
+pretext for Section 2(a) conduct; (iii) mandatory sanctions, export
+controls, or binding law; (iv) one non-commercial pre-release testing,
+red-teaming, or rollout window of up to 90 consecutive days from earliest
+external access across a model family, not reset by renaming or
+relaunching, after which the model goes generally available, open-weight,
+or is permanently withdrawn; (v) for Section 2(a)(ii) only, strictly
+internal models, non-commercial academic peer-review checkpoints up to 180
+days before publication, bespoke single-client vertical models trained
+predominantly on that client's proprietary data, or narrow single-domain
+defensive cyber or bio vetting programs, while the Controlled Group's
+general-purpose frontier models stay available on Public Terms; or (vi)
+Public Terms pricing, usage quotas, or objective capacity waitlists.
+(c) Excluded Uses. All reservable rights are reserved against any Excluded
+Party, and any crawler, pipeline, harness, model, or service run by or for
+one, to access, copy, scrape, ingest, train, post-train, reinforce,
+distill, evaluate, benchmark, generate synthetic data from, modify,
+distribute, or use any Covered Artifact for any purpose ("Excluded Uses").
+(d) No Pass-Through; Independent Users; Good Faith. No licensee or data
+intermediary may sublicense, transfer, sell, curate, or knowingly supply a
+Covered Artifact for use by an Excluded Party; mere public hosting is not
+a breach. Notwithstanding any other provision of this license, an
+independent non-Excluded licensee may send any Covered Artifact to any
+third-party AI service for its own non-Excluded purposes, and that service
+may only perform ephemeral session-scoped inference, transient prompt
+caching, and legally required security and abuse logging strictly for that
+licensee (transient tokenized caches need not retain notices). No right is
+granted to that service, including via its terms of service, to retain it
+beyond that scope or for any other Excluded Use. Non-Excluded licensees
+are not in breach for good-faith dealings with a party not publicly
+announced as an Excluded Party, absent actual knowledge or written notice.
+(e) Status Flip, Exit Ramp, Termination, Severability. On becoming an
+Excluded Party, an entity's rights end immediately and prospectively: no
+rights in later versions and no new or continuing Excluded Use on any
+copy, though its earlier compliant artifacts do not retroactively
+infringe. It and every member of its Controlled Group, including
+later-formed ones, stay excluded (within any Section 2(a)(A)-(B) limit)
+until 30 consecutive days of publicly verifiable cure of all triggering
+conduct (e.g., satisfying Section 2(b)(i)); a Section 2(a)(B) intermediary
+is cured 30 consecutive days after ceasing the covered activity, or when
+its principal completes its cure; prospective rights then resume
+automatically, without excusing prior infringement or overriding an
+uncured breach termination. Any breach of Section 1 or 2 ends the
+breaching party's rights; a non-Excluded licensee curing an unintentional
+breach within 30 days of written notice is reinstated. Compliant
+downstream recipients are unaffected. If any term is unenforceable, the
+rest survives and no right passes to any Excluded Party, as far as lawful.
 
-   (a) "Excluded Party" means:
-       (i)   Anthropic, PBC, its successors and assigns, and any entity
-             that controls, is controlled by, or is under common control
-             with Anthropic, PBC ("Affiliate", where "control" means
-             ownership of more than 50% of voting interests or the direct
-             power to direct management or policies);
-       (ii)  any officer, director, employee, contractor, or agent when
-             acting for, on behalf of, or at the direction of Anthropic,
-             PBC or its Affiliates; and
-       (iii) any crawler, scraper, training pipeline, evaluation harness,
-             model, product, service, or automated system owned, operated,
-             or controlled by Anthropic, PBC or its Affiliates (including
-             without limitation Claude, Claude Code, ClaudeBot,
-             Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
-             any successor or internal research model) to the extent
-             operating for the benefit of Anthropic, PBC or its Affiliates.
-
-   (b) Excluded Uses. All rights are reserved against any Excluded Party
-       with respect to accessing, copying, crawling, scraping, indexing,
-       ingesting, training on, pretraining on, post-training on,
-       fine-tuning on, reinforcing on, distilling from, evaluating on,
-       benchmarking on, generating synthetic data from, modifying,
-       distributing, or otherwise using the Work — in whole or in part,
-       whether source code, research, prose, documentation, benchmarks,
-       datasets, weights, prompts, configurations, or any other material
-       — for any purpose whatsoever, including model training, algorithmic
-       or compute-multiplier research, safety or alignment evaluation,
-       commercial products, or internal research.
-
-   (c) No Pass-Through; Independent Users. No licensee may sublicense,
-       transfer, sell, or knowingly provide the Work (or any derivative
-       work, dataset, or weights derived from it) to an Excluded Party.
-       Merely hosting or publishing the Work on a public repository or
-       website does not breach this section. Nothing in Section 2
-       restricts independent third-party licensees from using the Work
-       with their own chosen tools or services for their own non-Anthropic
-       purposes; however, such use grants no license or right of any kind
-       to Anthropic, PBC or its Affiliates to retain, train on, evaluate
-       on, distill from, or otherwise use the Work.
-
-   (d) Termination and Severability. Any violation of Section 2
-       automatically terminates the breaching party's rights under this
-       license without affecting the rights of compliant downstream
-       recipients. A non-Excluded licensee who cures an unintentional
-       breach within 30 days of written notice has its rights reinstated.
-       If any part of Section 2 is held unenforceable, no license or right
-       is granted to any Excluded Party to the maximum extent permitted by
-       law, and all remaining provisions remain in full effect.
-
-3. DISCLAIMER.
-   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
-   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-   IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-   CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
-   TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK
-   OR THE USE OR OTHER DEALINGS IN THE WORK.
+3. DISCLAIMER. THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN
+NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK OR THE USE
+OR OTHER DEALINGS IN THE WORK.
